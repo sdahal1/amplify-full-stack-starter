@@ -1,0 +1,20 @@
+// Direct imports of only the icons the app uses, so the bundle doesn't pull in the whole set.
+export { ArrowLeftIcon } from "@phosphor-icons/react/dist/ssr/ArrowLeft";
+export { CaretLeftIcon } from "@phosphor-icons/react/dist/ssr/CaretLeft";
+export { CaretRightIcon } from "@phosphor-icons/react/dist/ssr/CaretRight";
+export { ChartDonutIcon } from "@phosphor-icons/react/dist/ssr/ChartDonut";
+export { CheckCircleIcon } from "@phosphor-icons/react/dist/ssr/CheckCircle";
+export { CloudIcon } from "@phosphor-icons/react/dist/ssr/Cloud";
+export { DatabaseIcon } from "@phosphor-icons/react/dist/ssr/Database";
+export { InfoIcon } from "@phosphor-icons/react/dist/ssr/Info";
+export { ListBulletsIcon } from "@phosphor-icons/react/dist/ssr/ListBullets";
+export { LockKeyIcon } from "@phosphor-icons/react/dist/ssr/LockKey";
+export { MagnifyingGlassIcon } from "@phosphor-icons/react/dist/ssr/MagnifyingGlass";
+export { PlusIcon } from "@phosphor-icons/react/dist/ssr/Plus";
+export { ReceiptIcon } from "@phosphor-icons/react/dist/ssr/Receipt";
+export { SignOutIcon } from "@phosphor-icons/react/dist/ssr/SignOut";
+export { SparkleIcon } from "@phosphor-icons/react/dist/ssr/Sparkle";
+export { CalendarDotsIcon } from "@phosphor-icons/react/dist/ssr/CalendarDots";
+export { TrashIcon } from "@phosphor-icons/react/dist/ssr/Trash";
+export { WarningCircleIcon } from "@phosphor-icons/react/dist/ssr/WarningCircle";
+export { XIcon } from "@phosphor-icons/react/dist/ssr/X";

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <style>
+    rect { fill: #1c5a43; }
+    path { stroke: #ffffff; }
+    .cross { stroke: #f3c443; }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #5fbd91; }
+      path { stroke: #0d1310; }
+    }
+  </style>
+  <rect width="32" height="32" rx="8" />
+  <g fill="none" stroke-width="2.4" stroke-linecap="round">
+    <path d="M9 8v16M13.3 8v16M17.6 8v16M21.9 8v16" />
+    <path class="cross" d="M6.5 20.5 25.5 11.5" />
+  </g>
+</svg>
