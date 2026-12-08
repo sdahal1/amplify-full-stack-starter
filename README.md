@@ -25,13 +25,14 @@ You don't need Docker to deploy. You only need it (or [Finch](https://runfinch.c
 
 ## Deploy it to AWS Amplify
 
-1. Get the code and install the packages:
+1. Get the code:
 
    ```bash
    git clone https://github.com/sdahal1/tally-finance-tracker.git
    cd tally-finance-tracker
-   npm install
    ```
+
+   You don't need to run `npm install` to deploy: Amplify installs the packages and builds the site in the cloud. Run `npm install` and `npm run build` only if you want to check for build errors on your computer first.
 
 2. Sign in to AWS and check that the Amplify commands can see your account:
 
