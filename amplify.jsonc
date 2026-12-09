@@ -1,0 +1,27 @@
+// AWS Amplify app settings. `aws amplifygen3 deploy` reads this file.
+{
+  "name": "tally-finance-tracker",
+  "env": {
+    "production": {},
+    "preview": {}
+  },
+  // How Amplify builds the website: install, then the Next.js adapter runs `next build`
+  // and packages the output into .amplify/ for the CDN and server compute.
+  "deploy": {
+    "install": "npm ci",
+    "build": "npx @aws-amplifygen3/adapter-nextjs",
+    "output_directory": ".amplify"
+  },
+  // The backend: a PostgreSQL database, sign-in, and a Data API.
+  // Tables and their access rules live in migrations/. Sign-in settings live here.
+  "backend": {
+    "auth": {
+      // The name users see on sign-in pages and in auth emails.
+      "appName": "Tally",
+      "emailAndPassword": {
+        "enabled": true,
+        "minPasswordLength": 8
+      }
+    }
+  }
+}
